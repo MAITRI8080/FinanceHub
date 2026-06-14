@@ -8,6 +8,9 @@ import Home from "./routes/Home";
 import Transactions from "./routes/Transactions";
 import PersistLogin from "./components/auth/PersistLogin";
 import AuthRoot from "./routes/AuthRoot";
+
+
+
 import Settings from "./routes/Settings";
 export const router = createBrowserRouter([
   {
